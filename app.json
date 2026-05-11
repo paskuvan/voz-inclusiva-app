@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Voz Inclusiva",
+    "slug": "voz-inclusiva",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "vozinclusiva",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "us.paskuvan.vozinclusiva",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "us.paskuvan.vozinclusiva",
+      "adaptiveIcon": {
+        "backgroundColor": "#0F0F0F"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
