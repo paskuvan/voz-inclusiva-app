@@ -53,21 +53,3 @@ Por defecto iOS usa la voz "compacta" (sintética y robótica). Para escuchar la
 3. Abre Voz Inclusiva → ⚙ Configuración → selecciona la voz mejorada
 4. Las voces Premium son **mucho** más naturales
 
-## Probar antes de publicar
-
-Antes de pasar al EAS Build y App Store, úsala una semana en la vida real (en la mesa, con tu familia). Anota:
-
-- ¿Qué frases nuevas agregaste?
-- ¿La velocidad por defecto está bien?
-- ¿El historial es útil o estorba?
-- ¿Algún gesto te falta?
-
-Con esos aprendizajes iteramos antes de empaquetar para App Store.
-
-## Próximos pasos sugeridos
-
-**Fase 2:** Carpetas de frases por contexto (familia, trabajo, médico), búsqueda dentro de frases, iconos por categoría.
-
-**Fase 3:** Widget de iOS con las 3 frases más usadas en pantalla de inicio, Atajos de Siri ("Hey Siri, voz inclusiva di X"), Share Sheet desde otras apps.
-
-**Fase 4:** Build de producción con EAS, TestFlight, App Store.
